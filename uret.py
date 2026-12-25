@@ -28,7 +28,7 @@ def sayfa(k, o):
 <p><strong>Çocuklar.</strong> Çocuklardan bilerek kişisel bilgi toplamayız. Oyunda sohbet ve serbest yazı yoktur. Kumar ve bahis yoktur; oyunlarda gerçek ya da oyun parası yatırılmaz.</p>
 <p><strong>Haklarınız ve iletişim.</strong> Sorular ve istekler için: {E}. Politika değişirse bu sayfada yayınlanır.</p>
 <h2 id="sil">Veri silme</h2>
-<p>Sunucuda yalnız rastgele oyuncu kimliğin, takma adın, skorların ve arkadaş listen tutulur. Silinmesini istemek için {E} adresine oyunun adını ve (Ayarlar'da görünen) oyuncu kodunu yaz; en geç 30 gün içinde bu verileri sileriz. Telefondaki ilerleme, oyunu kaldırınca silinir. Sunucu verisi silinince arkadaş listen ve skorların da silinir.</p>
+<p>Sunucuda yalnız rastgele oyuncu kimliğin, takma adın, skorların ve arkadaş listen tutulur. Silinmesini istemek için {E} adresine oyunun adını ve Arkadaşlar sayfasında görünen takma adını yaz; en geç 30 gün içinde bu verileri sileriz. Telefondaki ilerleme, oyunu kaldırınca silinir. Sunucu verisi silinince arkadaş listen ve skorların da silinir.</p>
 <h2 id="en">English</h2>
 <p><strong>Last updated: 26 December 2026. Developer: B&amp;S Games. Game: {ad} ({pk})</strong></p>
 <p><strong>What we collect.</strong> The game has no accounts and does not ask for your name, e-mail, phone number, contacts, photos or precise location. Progress, gold and settings are stored on your phone and are deleted when you remove the game.</p>
