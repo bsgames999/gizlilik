@@ -38,7 +38,7 @@ def sayfa(k, o):
 <p><strong>Children.</strong> We do not knowingly collect personal information from children. There is no chat or free text in the game. There is no gambling or betting; no real or in-game money is staked in matches.</p>
 <p><strong>Your rights and contact.</strong> Questions and requests: {E}. Changes to this policy will be published on this page.</p>
 <h2 id="sil-en">Data deletion</h2>
-<p>The server keeps only your random player ID, nickname, scores and friend list. To request deletion, write to {E} with the game name and the player code shown in Settings; we delete this data within 30 days. Progress on your phone is deleted when you remove the game. When server data is deleted, your friend list and scores are deleted too.</p>
+<p>The server keeps only your random player ID, nickname, scores and friend list. To request deletion, write to {E} with the game name and the nickname shown on the Friends page; we delete this data within 30 days. Progress on your phone is deleted when you remove the game. When server data is deleted, your friend list and scores are deleted too.</p>
 </body></html>
 """
 for k, o in OYUN.items():
