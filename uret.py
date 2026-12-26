@@ -7,6 +7,14 @@ OYUN = {
    en_satin="Products bought through Google Play: &quot;No ads&quot;, special card decks, a diamond pack and an energy refill. We never see card details. The game only learns whether a product is owned.", video=True),
  "masa": dict(ad="Blossom Table", paket="com.bsgames.tabletop", tr_satin="Google Play ile alınan ürünler: &quot;Reklamsız&quot; ve enerji dolumu. Kart bilgilerini biz görmeyiz. Oyun yalnız ürünün alınıp alınmadığını öğrenir.",
    en_satin="Products bought through Google Play: &quot;No ads&quot; and an energy refill. We never see card details. The game only learns whether a product is owned.", video=False),
+ "magnet": dict(ad="Magic Magnets", paket="com.bsgames.magnets", tr_satin="Google Play ile alınan ürünler: &quot;Reklamsız&quot; ve enerji dolumu. Kart bilgilerini biz görmeyiz. Oyun yalnız ürünün alınıp alınmadığını öğrenir.",
+   en_satin="Products bought through Google Play: &quot;No ads&quot; and an energy refill. We never see card details. The game only learns whether a product is owned.", video=False),
+ "avvadisi": dict(ad="Poof Valley", paket="com.avvadisi.oyun", tr_satin="Google Play ile alınan ürünler: &quot;Reklamsız&quot; ve enerji dolumu. Kart bilgilerini biz görmeyiz. Oyun yalnız ürünün alınıp alınmadığını öğrenir.",
+   en_satin="Products bought through Google Play: &quot;No ads&quot; and an energy refill. We never see card details. The game only learns whether a product is owned.", video=False),
+ "eslestir": dict(ad="Garage Story", paket="com.bsgames.eslestir", tr_satin="Google Play ile alınan ürünler: &quot;Reklamsız&quot; ve enerji dolumu. Kart bilgilerini biz görmeyiz. Oyun yalnız ürünün alınıp alınmadığını öğrenir.",
+   en_satin="Products bought through Google Play: &quot;No ads&quot; and an energy refill. We never see card details. The game only learns whether a product is owned.", video=False),
+ "tenekefilo": dict(ad="Scrapyard Aces", paket="com.bsgames.sanayi", tr_satin="Google Play ile alınan ürünler: &quot;Reklamsız&quot; ve enerji dolumu. Kart bilgilerini biz görmeyiz. Oyun yalnız ürünün alınıp alınmadığını öğrenir.",
+   en_satin="Products bought through Google Play: &quot;No ads&quot; and an energy refill. We never see card details. The game only learns whether a product is owned.", video=False)
 }
 CSS = "body{font-family:system-ui,Segoe UI,Roboto,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#211442;background:#fff2fa}\nh1{color:#805ce0}h2{border-bottom:3px solid #ffcc2e;padding-bottom:.2rem;margin-top:2rem}a{color:#805ce0}"
 def sayfa(k, o):
