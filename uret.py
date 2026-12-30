@@ -11,7 +11,7 @@ OYUN = {
    en_satin="Products bought through Google Play: &quot;No ads&quot; and an energy refill. We never see card details. The game only learns whether a product is owned.", video=True),
  "magnet": dict(ad="Magic Magnets", paket="com.bsgames.magnets", tr_satin="Google Play ile alınan ürünler: &quot;Reklamsız&quot; ve enerji dolumu. Kart bilgilerini biz görmeyiz. Oyun yalnız ürünün alınıp alınmadığını öğrenir.",
    en_satin="Products bought through Google Play: &quot;No ads&quot; and an energy refill. We never see card details. The game only learns whether a product is owned.", video=True),
- "avvadisi": dict(ad="Poof Valley", paket="com.avvadisi.oyun", tr_satin="Google Play ile alınan ürünler: &quot;Reklamsız&quot; ve enerji dolumu. Kart bilgilerini biz görmeyiz. Oyun yalnız ürünün alınıp alınmadığını öğrenir.",
+ "avvadisi": dict(ad="Poof Valley", paket="com.avvadisi.oyun", acik=True, tr_satin="Google Play ile alınan ürünler: &quot;Reklamsız&quot; ve enerji dolumu. Kart bilgilerini biz görmeyiz. Oyun yalnız ürünün alınıp alınmadığını öğrenir.",
    en_satin="Products bought through Google Play: &quot;No ads&quot; and an energy refill. We never see card details. The game only learns whether a product is owned.", video=True),
  "eslestir": dict(ad="Garage Story", paket="com.bsgames.eslestir", tr_satin="Google Play ile alınan ürünler: &quot;Reklamsız&quot; ve enerji dolumu. Kart bilgilerini biz görmeyiz. Oyun yalnız ürünün alınıp alınmadığını öğrenir.",
    en_satin="Products bought through Google Play: &quot;No ads&quot; and an energy refill. We never see card details. The game only learns whether a product is owned.", video=True),
@@ -33,8 +33,8 @@ def sayfa(k, o):
         en_giris = "Signing in is not needed to play. Playing with friends and making purchases require signing in with a Google account."
     tr_ark = "yalnız davet koduyla eklediğin arkadaşlar takma adını ve skorlarını görür."; en_ark = "only friends you add with an invite code see your nickname and scores."
     if o.get("acik"):
-        tr_ark = "Bu oyunda <strong>puan, rekor ve kapışma listeleri bütün oyunculara açıktır</strong>: hazır listeden gelen takma adın ve puanın orada görünür, başka hiçbir bilgin görünmez. Takma adını ayarlardan değiştirebilir, kaydını &quot;Hesabımı sil&quot; ile kaldırabilirsin."
-        en_ark = "In this game the <strong>score, record and contest rankings are visible to all players</strong>: your nickname (picked from a fixed list) and your score appear there and nothing else. You can change the nickname in the settings and remove your record with &quot;Delete my account&quot;."
+        tr_ark = "Bu oyunda <strong>skor tabloları bütün oyunculara açıktır</strong>: sunucunun verdiği kullanıcı adın (ör. guesta00001) ve puanın orada görünür, başka hiçbir bilgin görünmez. Arkadaşlarla karşılıklı oyun yoktur, yalnız skorlar karşılaştırılır. Kaydını &quot;Hesabımı sil&quot; ile kaldırabilirsin."
+        en_ark = "In this game the <strong>leaderboards are visible to all players</strong>: the username given by our server (e.g. guesta00001) and your score appear there and nothing else. There is no head-to-head play with friends, only scores are compared. You can remove your record with &quot;Delete my account&quot;."
     return f"""<!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>B&amp;S Games: {ad} Gizlilik Politikası / Privacy Policy</title>
